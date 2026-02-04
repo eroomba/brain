@@ -1,0 +1,1 @@
+gcc main.c helpers.c brain.c -o ../brain.exe -L lib/ -I include/ -lraylib -lopengl32 -lgdi32 -lwinmm
